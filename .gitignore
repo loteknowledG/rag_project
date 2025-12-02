@@ -1,0 +1,71 @@
+# Python / venv
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Chainlit
+.chainlit/
+.chainlit/config.toml
+.chainlit/translations/
+
+# LlamaIndex / vector store
+storage/
+index/
+*.faiss
+*.pkl
+*.bin
+*.idx
+
+# Ollama (never commit models!)
+models/
+ollama/
+
+# Data /data folder — NEVER commit your real resume or private docs!
+data/
+documents/
+docs/
+my_resume.pdf
+*.pdf
+*.docx
+*.txt
+
+# Logs & temp
+*.log
+temp/
+tmp/
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.sublime-workspace
+
+# Hugging Face cache (huge!)
+/root/.cache/huggingface/
+/home/runner/.cache/huggingface/
+.cache/
+
+# Misc
+node_modules/ 
+npm-debug.log
+
+# LlamaIndex storage — NEVER commit this
+index_storage/
+storage/
+*.json          # catches default__vector_store.json and others
+*.faiss
+*.pkl
+*.bin
